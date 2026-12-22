@@ -21,3 +21,4 @@ Folgende Inhalte der 4. Klasse möchte ich wiederholen:
 | 2026-09-23 | Setup-HÜ, Wiederholungswünsche | dieses README |
 | 2026-09-30 | KM7-02 Chi-Quadrat-Test | [2026-09-30-chi-quadrat-test/loesung.md](2026-09-30-chi-quadrat-test/loesung.md) |
 | 2026-10-21 | Themen & Fragestellungen | [2026-10-16_hü/](2026-10-16_hü/) |
+| 2026-12-16 | Praxistest 9.12. nachgearbeitet (Bäckerei + Studierende) | [2026-12-09__test/](2026-12-09__test/) |
